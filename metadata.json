@@ -1,0 +1,8 @@
+{
+  "name": "Copy of LinkedAI - Professional Network",
+  "description": "A high-fidelity professional networking platform clone with integrated Gemini-powered career assistance and smart networking tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
